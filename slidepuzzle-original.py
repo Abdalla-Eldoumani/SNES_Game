@@ -145,7 +145,7 @@ def main():
             elif button_state & (1 << 2):  # Select Button
                 terminate()
 
-        if slideTo:
+        if slideTo and isValidMove(mainBoard, slideTo):
             slideAnimation(mainBoard, slideTo, msg, 8)  # Show slide on screen
             makeMove(mainBoard, slideTo)
             allMoves.append(slideTo)  # Record the slide
