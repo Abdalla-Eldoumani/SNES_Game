@@ -2,9 +2,9 @@
 
 I play a slide puzzle on my computer with a Super Nintendo controller, and a Raspberry Pi 4 sits in between. There's no operating system on the Pi. It boots straight into a small C program that reads the buttons and sends them down a serial cable.
 
-[<img src="photo.jpg" width="320" alt="My hand holding a grey Super Nintendo controller in front of a monitor, where the slide puzzle says Solved!">](SNES_Game.mp4?raw=true)
+https://github.com/user-attachments/assets/1f8f3bde-23d2-4cce-bcc6-2d6b0a7b9bc5
 
-It's from CPSC 359 at the University of Calgary, fall 2024. In [the video](SNES_Game.mp4?raw=true) I slide a few tiles, reset the board, have it solved for me, deal a new one and quit, all from the controller. It's 58 seconds long and too big for GitHub to play, so the link downloads it (14 MB).
+It's from CPSC 359 at the University of Calgary, fall 2024. In the video I slide a few tiles, reset the board, have it solved for me, deal a new one and quit, all from the controller. The row of 16 bits is the number the game reads from the Pi, with a 1 for the button I'm pressing. Dealing the new puzzle runs at four times the speed. [The whole recording](SNES_Game.mp4?raw=true) is 58 seconds long (a 14 MB download).
 
 ## How the Pi reads the buttons
 
